@@ -1,0 +1,295 @@
+Abidjan
+Abu Dhabi
+Accra
+Addis Ababa
+Adelaide
+Algiers
+Alexandria
+Alicante
+Almaty
+Amman
+Amsterdam
+Ankara
+Antananarivo
+Antwerp
+Apia
+Athens
+Auckland
+Baghdad
+Bahrain
+Bamako
+Bangkok
+Barranquilla
+Basseterre
+Batumi
+Beirut
+Belgrade
+Belize City
+Benghazi
+Bern
+Berlin
+Bilbao
+Bishkek
+Bogota
+Boise
+Boston
+Bouaké
+Brasilia
+Bratislava
+Bristol
+Bucharest
+Budapest
+Buenos Aires
+Cairo
+Calgary
+Cape Town
+Caracas
+Casablanca
+Cebu City
+Changsha
+Charlotte
+Chicago
+Chisinau
+Colombo
+Copenhagen
+Cordoba
+Dakar
+Dallas
+Damascus
+Dar es Salaam
+Davos
+Delhi
+Denver
+Dhaka
+Dili
+Dublin
+Düsseldorf
+Edinburgh
+Eindhoven
+El Paso
+Entebbe
+Erbil
+Erlangen
+Esch-sur-Alzette
+Essen
+Estoril
+Faisalabad
+Fukuoka
+Gaborone
+Gdansk
+Geneva
+Georgetown
+Ghent
+Glasgow
+Goa
+Gold Coast
+Grand Rapids
+Granada
+Granma
+Graz
+Guatemala City
+Guayaquil
+Guadalajara
+Guangzhou
+Hamburg
+Harare
+Hanoi
+Hartford
+Haifa
+Hakodate
+Halifax
+Hamamatsu
+Hangzhou
+Hannover
+Harbin
+Harrisburg
+Hasselt
+Havana
+Helsinki
+Heraklion
+Hiroshima
+Ho Chi Minh City
+Honolulu
+Houston
+Hyderabad
+Islamabad
+Istanbul
+Iwate
+Izmir
+Jakarta
+Jamshedpur
+Jeddah
+Jerusalem
+Jinan
+Johannesburg
+Joensuu
+Jönköping
+Kabul
+Kano
+Karachi
+Kathmandu
+Kazan
+Khartoum
+Kiev
+Kinshasa
+Kingston
+Kobe
+Kolkata
+Kuwait City
+Kyiv
+La Paz
+Laredo
+Las Vegas
+Laval
+Le Havre
+León
+Leipzig
+Lima
+Lisbon
+Liverpool
+Lodz
+London
+Los Angeles
+Luanda
+Lubumbashi
+Luxembourg
+Lyon
+Madrid
+Málaga
+Manchester
+Manama
+Manila
+Maputo
+Marseille
+Mataram
+Mbabane
+Medan
+Memphis
+Mendoza
+Mexico City
+Miami
+Milan
+Milwaukee
+Minneapolis
+Mogadishu
+Monaco
+Montpellier
+Montreal
+Moscow
+Mumbai
+Muscat
+Mysore
+Nairobi
+Naples
+Nassau
+Nicosia
+Niamey
+Nice
+Nagoya
+Nanjing
+Nashville
+Ndola
+Neuquén
+New Delhi
+Newark
+Newcastle
+New Orleans
+Niigata
+Nouakchott
+Novosibirsk
+Nuuk
+Oaxaca
+Odessa
+Osaka
+Oslo
+Ottawa
+Ouagadougou
+Oxford
+Palermo
+Palerme
+Panama City
+Paris
+Patna
+Perth
+Phoenix
+Philadelphia
+Phnom Penh
+Pittsburgh
+Plovdiv
+Podgorica
+Port Louis
+Porto
+Portland
+Prague
+Pretoria
+Quito
+Rabat
+Raleigh
+Ramallah
+Rangoon
+Ras Al Khaimah
+Reykjavik
+Richmond
+Rio de Janeiro
+Riyadh
+Rome
+Rotterdam
+Sacramento
+Salvador
+San Antonio
+San Diego
+San Francisco
+San José
+Santiago
+São Paulo
+Savannah
+Seattle
+Seville
+Shanghai
+Sheffield
+Singapore
+Skopje
+Sofia
+Stockholm
+Surabaya
+Suzhou
+Taipei
+Tallinn
+Tangier
+Tehran
+Tel Aviv
+Thessaloniki
+The Hague
+Tokyo
+Toronto
+Toulouse
+Tripoli
+Tunis
+Turin
+Ulaanbaatar
+Valencia
+Vancouver
+Varanasi
+Vienna
+Vilnius
+Vladivostok
+Volgograd
+Warsaw
+Washington
+Wellington
+West Palm Beach
+Wichita
+Wroclaw
+Wuhan
+Xi'an
+Xiamen
+Yokohama
+Zagreb
+Zanzibar
+Zurich
+Abuja
+Adana
+Aden
+Ahmedabad
+Ajaccio
+Akure
