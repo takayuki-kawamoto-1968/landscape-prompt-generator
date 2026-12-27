@@ -1,0 +1,262 @@
+Anatolia
+Andalusia
+Appalachia
+Arabia
+Australia (continent)
+Balkans
+Baja California
+Basque Country
+Bavaria
+Bengal
+Bohemia
+Brittany
+Carpathians
+Catalonia
+Central America
+Central Europe
+Central Valley
+Caucasus
+Caribbean
+Central Asia
+Chaco
+Chesapeake Bay
+Chilean Coast
+Congo Basin
+Corsica
+Crimea
+Cumbria
+Danube Delta
+Darien Gap
+Deccan Plateau
+Delaware Valley
+Denali Region
+Dinaric Alps
+Donbas
+East Africa
+Eastern Europe
+East Midlands
+East Pakistan
+East Timor
+Eastern Cape
+Eastern Europe
+Eastern Highlands
+Eastern Siberia
+Eastern United States
+Ebro Valley
+Ecuadorian Coast
+Egypt (Nile Valley)
+Elbe Valley
+English Midlands
+English Riviera
+Equatorial Guinea
+Eritrean Highlands
+Ethiopian Highlands
+European Union
+Falkland Islands
+Faroe Islands
+Fennoscandia
+Fertile Crescent
+Fiji Islands
+Florida Keys
+French Guiana
+French Polynesia
+Galápagos
+Galicia
+Gambia River
+Garonne Valley
+Georgia (country)
+German states
+Greater Antilles
+Great Lakes Region
+Greek islands
+Greenland
+Gulf of Mexico
+Guyana Highlands
+Himalayas
+Hindustan
+Hubei
+Hudson Bay
+Hungary
+Iberian Peninsula
+Iceland
+India
+Indochina
+Indonesia
+Inner Mongolia
+Iran
+Iraq
+Ireland
+Israel
+Italian peninsula
+Java
+Kalahari Desert
+Kamchatka
+Karoo
+Kashmir
+Katanga
+Khyber Pass
+Korea (peninsula)
+Kurdistan
+Kyrgyzstan
+La Mancha
+Lake Baikal
+Lake Chad
+Lake District
+Lake Malawi
+Lake Nicaragua
+Lake Tanganyika
+Lake Victoria
+Laos
+Latin America
+Lebanon
+Lesser Antilles
+Levant
+Libya
+Lorraine
+Lower Saxony
+Lower Silesia
+Lower Yangtze
+Luxembourg
+Madagascar
+Maghreb
+Maine
+Mali
+Manitoba
+Manchuria
+Mantua
+Maracaibo Basin
+Mariana Islands
+Markham Valley
+Marshall Islands
+Masai Mara
+Mauritania
+Mazovia
+Mecca
+Mediterranean
+Mesopotamia
+Mexico (region)
+Middle East
+Midwestern United States
+Minas Gerais
+Mississippi Delta
+Missouri River
+Mongolia
+Montevideo
+Morocco
+Moselle Valley
+Mozambique
+Myanmar
+Namibia
+Naples region
+Netherlands
+New England
+New Guinea
+New Zealand
+Niger
+Nile Delta
+North Africa
+Northern Ireland
+Northern Italy
+Northern Mariana Islands
+North Macedonia
+Norway
+Nova Scotia
+Nunavut
+Oaxaca
+Occitania
+Odisha
+Okinawa
+Ontario
+Orissa
+Oregon
+Ossetia
+Ottoman Empire
+Pakistan
+Panama Canal region
+Papua New Guinea
+Paraguay
+Patagonia
+Pennsylvania
+Peru
+Piedmont
+Philippines
+Pomerania
+Pontic Steppe
+Portugal
+Punjab
+Quebec
+Queensland
+Rhine Valley
+Rhône Valley
+Rio de Janeiro
+Romania
+Ruhr
+Russia
+Ryukyu Islands
+Sahel
+Sahara Desert
+Sakhalin
+San Francisco Bay Area
+São Paulo region
+Scandinavia
+Scotland
+Senegal River
+Serbia
+Sicily
+Siberia
+Sinai Peninsula
+Slovakia
+Slovenia
+Somalia
+South Africa
+Southern California
+Southern Europe
+Southern Italy
+South Korea
+South Ossetia
+South Sudan
+Spain
+Sri Lanka
+St. Lucia
+Stockholm
+Sumatra
+Suriname
+Sweden
+Switzerland
+Syria
+Tasmania
+Tamil Nadu
+Tanzania
+Tennessee Valley
+Texas
+Tibet
+Timor-Leste
+Togo
+Transcaucasia
+Transylvania
+Tripoli region
+Tunisia
+Turkey
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+United Kingdom
+Upper Silesia
+Uruguay
+Uzbekistan
+Vermont
+Venezuela
+Vietnam
+Virginia
+Wales
+West Africa
+Western Australia
+Western Cape
+Western Europe
+Western Sahara
+West Indies
+Wyoming
+Yemen
+Zambia
+Zimbabwe
